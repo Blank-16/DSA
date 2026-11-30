@@ -47,6 +47,7 @@
 | [0746-min-cost-climbing-stairs](https://github.com/Blank-16/DSA/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0931-minimum-falling-path-sum](https://github.com/Blank-16/DSA/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/Blank-16/DSA/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [1357-apply-discount-every-n-orders](https://github.com/Blank-16/DSA/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1463-cherry-pickup-ii](https://github.com/Blank-16/DSA/tree/main/1463-cherry-pickup-ii/) | Hard |
 | [1584-min-cost-to-connect-all-points](https://github.com/Blank-16/DSA/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Blank-16/DSA/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
@@ -166,6 +167,7 @@
 | ------- | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/Blank-16/DSA/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/Blank-16/DSA/tree/main/0395-longest-substring-with-at-least-k-repeating-characters/) | Medium |
+| [1357-apply-discount-every-n-orders](https://github.com/Blank-16/DSA/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -200,4 +202,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Blank-16/DSA/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/Blank-16/DSA/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 <!---LeetCode Topics End-->
