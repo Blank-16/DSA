@@ -37,6 +37,7 @@
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/Blank-16/DSA/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0016-3sum-closest](https://github.com/Blank-16/DSA/tree/main/0016-3sum-closest/) | Medium |
 | [0063-unique-paths-ii](https://github.com/Blank-16/DSA/tree/main/0063-unique-paths-ii/) | Medium |
 | [0064-minimum-path-sum](https://github.com/Blank-16/DSA/tree/main/0064-minimum-path-sum/) | Medium |
@@ -180,6 +181,7 @@
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/Blank-16/DSA/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0395-longest-substring-with-at-least-k-repeating-characters](https://github.com/Blank-16/DSA/tree/main/0395-longest-substring-with-at-least-k-repeating-characters/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
@@ -194,6 +196,7 @@
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/Blank-16/DSA/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [1004-max-consecutive-ones-iii](https://github.com/Blank-16/DSA/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1201-ugly-number-iii](https://github.com/Blank-16/DSA/tree/main/1201-ugly-number-iii/) | Medium |
 ## Queue
