@@ -13,6 +13,7 @@
 | [1143-longest-common-subsequence](https://github.com/Blank-16/DSA/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Blank-16/DSA/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Blank-16/DSA/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/Blank-16/DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -166,6 +167,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0016-3sum-closest](https://github.com/Blank-16/DSA/tree/main/0016-3sum-closest/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/Blank-16/DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
