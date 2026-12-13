@@ -12,6 +12,7 @@
 | [1092-shortest-common-supersequence](https://github.com/Blank-16/DSA/tree/main/1092-shortest-common-supersequence/) | Hard |
 | [1143-longest-common-subsequence](https://github.com/Blank-16/DSA/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Blank-16/DSA/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1844-replace-all-digits-with-characters](https://github.com/Blank-16/DSA/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Blank-16/DSA/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Blank-16/DSA/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/Blank-16/DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
