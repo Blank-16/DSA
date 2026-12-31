@@ -73,6 +73,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/Blank-16/DSA/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+| [1791-find-center-of-star-graph](https://github.com/Blank-16/DSA/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [2685-count-the-number-of-complete-components](https://github.com/Blank-16/DSA/tree/main/2685-count-the-number-of-complete-components/) | Medium |
 ## Minimum Spanning Tree
 | Problem Name | Difficulty |
