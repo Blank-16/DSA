@@ -205,6 +205,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Blank-16/DSA/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
+| [0278-first-bad-version](https://github.com/Blank-16/DSA/tree/main/0278-first-bad-version/) | Easy |
 | [1004-max-consecutive-ones-iii](https://github.com/Blank-16/DSA/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1201-ugly-number-iii](https://github.com/Blank-16/DSA/tree/main/1201-ugly-number-iii/) | Medium |
 ## Queue
@@ -248,4 +249,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Blank-16/DSA/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/Blank-16/DSA/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
